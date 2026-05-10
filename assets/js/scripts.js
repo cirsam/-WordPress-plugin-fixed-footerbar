@@ -12,4 +12,3 @@ fixedfooterbar.classList.add("hide");
 
 
 removebar.addEventListener('click', handleClick);
-
